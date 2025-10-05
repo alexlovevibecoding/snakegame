@@ -1,0 +1,16 @@
+{
+  "name": "snakegame",
+  "version": "1.0.0",
+  "description": "Traditional multiplayer snake game with Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["snake", "game", "socket.io", "multiplayer"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1"
+  }
+}
